@@ -1,0 +1,16 @@
+Script started on 2026-12-19 16:22:50+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="72" LINES="38"]
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hssleep 1000 &[?2004l
+[1] 289916
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hpps aux + |s   sleep 1000         grep "sleep"[?2004l
+krishna+  289916  0.0  0.0   6020  4212 pts/2    SN   16:22   0:00 sleep 1000
+krishna+  290105  0.0  0.0   6912  4428 pts/2    S+   16:23   0:00 grep sleep
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hkkill -9 2888 9616   16[?2004l
+kill: kill 288916 failed: no such process
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hkill -9 288916916 [1C916[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h
+[1]  + killed     sleep 1000
+[0m[27m[24m[J$ [Kpp u ps aux | ge rep "sleep"[?2004l
+krishna+  290964  0.0  0.0   6912  4420 pts/2    S+   16:24   0:00 grep sleep
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004heexit[?2004l
+
+Script done on 2026-12-19 16:24:21+05:30 [COMMAND_EXIT_CODE="0"]

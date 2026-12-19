@@ -1,0 +1,2349 @@
+Script started on 2026-12-19 22:23:14+05:30 [TERM="xterm-256color" TTY="/dev/pts/4" COLUMNS="72" LINES="38"]
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccp 0 -r /home     ! ~/day-04-bash-backup ~/day-05-cron[?2004l
+cp: cannot stat '/home/krishnamohan/day-04-bash-backup': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcp -r ~/day-04-bash-backup ~/day-05-cron/ ~/day-05-cron[14Db ~/day-05-cron[14Da ~/day-05-cron[14Dc ~/day-05-cron[14Dk ~/day-05-cron[14Du ~/day-05-cron[14Dp ~/day-05-cron[14D. ~/day-05-cron[14Ds ~/day-05-cron[14Dh ~/day-05-cron[14D[?2004l
+cp: cannot stat '/home/krishnamohan/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcp -r ~/day-04-bash-backup/backup.sh ~/day-05-cron[1C[P[45C [46D[P[45C [46D[P[44C [46D[?2004l
+cp: cannot stat '/home/krishnamohan/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcp ~/day-04-bash-backup/backup.sh ~/day-05-cron[1C[1Chday-04-bash-backup/backup.sh ~/day-05-cron[42Doday-04-bash-backup/backup.sh ~/day-05-cron[42Dmday-04-bash-backup/backup.sh ~/day-05-cron[42Deday-04-bash-backup/backup.sh ~/day-05-cron[42D/day-04-bash-backup/backup.sh ~/day-05-cron[42Dkday-04-bash-backup/backup.sh ~/day-05-cron[42Drday-04-bash-backup/backup.sh ~/day-05-cron[42Diday-04-bash-backup/backup.sh ~/day-05-cron[42Dsday-04-bash-backup/backup.sh ~/day-05-cron[42Dhday-04-bash-backup/backup.sh ~/day-05-cron[42Dnday-04-bash-backup/backup.sh ~/day-05-cron[42Daday-04-bash-backup/backup.sh ~/day-05-cron[42Dmday-04-bash-backup/backup.sh ~/day-05-cron[42Doday-04-bash-backup/backup.sh ~/day-05-cron[42Dhday-04-bash-backup/backup.sh ~/day-05-cron[42Daday-04-bash-backup/backup.sh ~/day-05-cron[42Dnday-04-bash-backup/backup.sh ~/day-05-cron[42D/day-04-bash-backup/backup.sh ~/day-05-cron[42Dlday-04-bash-backup/backup.sh ~/day-05-cron[42Diday-04-bash-backup/backup.sh ~/day-05-cron[42Dnday-04-bash-backup/backup.sh ~/day-05-cron[42Duday-04-bash-backup/backup.sh ~/day-05-cron[42Dxday-04-bash-backup/backup.sh ~/day-05-cron [K[A[30C-day-04-bash-backup/backup.sh ~/day-05-cron[A[30Cbday-04-bash-backup/backup.sh ~/day-05-cron[A[30Caday-04-bash-backup/backup.sh ~/day-05-cron[A[30Csday-04-bash-backup/backup.sh ~/day-05-cron[A[30Chday-04-bash-backup/backup.sh ~/day-05-cron[A[30C-day-04-bash-backup/backup.sh ~/day-05-cron[A[30Csday-04-bash-backup/backup.sh ~/day-05-cron[A[30Ccday-04-bash-backup/backup.sh ~/day-05-cron[A[30Crday-04-bash-backup/backup.sh ~/day-05-cron[A[30Caday-04-bash-backup/backup.sh ~/day-05-cron[A[30Ctday-04-bash-backup/backup.sh ~/day-05-cron[A[30Ccday-04-bash-backup/backup.sh ~/day-05-cron[A[30Chday-04-bash-backup/backup.sh ~/day-05-cron[A[30C-day-04-bash-backup/backup.sh ~/day-05-cron[A[30Clday-04-bash-backup/backup.sh ~/day-05-cron[A[30Caday-04-bash-backup/backup.sh ~/day-05-cron[A[30Cbday-04-bash-backup/backup.sh ~/day-05-cron[A[30Csday-04-bash-backup/backup.sh ~/day-05-cron[A[30C/day-04-bash-backup/backup.sh ~/day-05-cron[A[30C[1C[P[66Cup[P[17C [A[14D[?2004l[1B
+cp: cannot stat '/home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh ~/day-05-cron[K[K            /home/krishnamohn/linux-bash= -scratch-labs/day-05-cron[?2004l
+cp: cannot stat '/home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terminal_session.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hppwd[?2004l
+/home/krishnamohan/linux-from-scratch-labs/day-05-cron
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hpwdls cp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh /home/krishnamohn/linux-bash-scratch-labs/day-05-cron[K[A[56Dls[K[1B[K[A[4Cpwdls cp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh /home/krishnamohn/linux-bash-scratch-labs/day-05-cron[K[53D~[40P[26C[K[14D[13D/home/krishnamohn/linux-bash-scratch-labs/day-05-cron                                                     .[?2004l
+cp: cannot stat '/home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[K[Apwd[K[1B[K[A[5Ccp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[K[A[71C[P[48Cp.sh . [A[17C[P[49C.sh . [A[17C[P[50Csh . [A[17C[P[51Ch . [A[17C[P[52C . [A[17C[P[53C. [K[A[17C[P[54C[K[1B[K[A[17C[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D[P[54C [55D~linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[54D/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[54D[?2004l[1Bcp: cannot stat '/home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh': No such file or directory
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004httree[?2004l
+.
+└── terminal_session.log
+
+1 directory, 1 file
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccd c  treecp ~/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[50D/home/krishnamohan/linux-bash-scratc[2Clabs/day-04-ba[2C-backup/backup.sh .[K[A[71C[61D~[17P[49Cp.sh .[K[1B[K[A[61C[59Dtree                                                       [55Dcp ~/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[P[44C [45D[P[44C [45D[P[44C [45D[P[44C [45Df-scratch-labs/day-04-bash-backup/backup.sh .[44Dr-scratch-labs/day-04-bash-backup/backup.sh .[44Dn-scratch-labs/day-04-bash-backup/backup.sh .[44D[P[44C [45Do-scratch-labs/day-04-bash-backup/backup.sh .[44Dm-scratch-labs/day-04-bash-backup/backup.sh .[44D[?2004l[1B[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hn lls[?2004l
+backup.sh  terminal_session.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccat  c  nnano backup.sh[?2004l
+[?2004h[?1049h[22;0;0t[1;38r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[36;30H(B[0;7m[ Reading... ](B[m[36;28H(B[0;7m[ Read 18 lines ](B[m[H(B[0;7m  GNU nano 9.3                   backup.sh                              [1;71H(B[m[37d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^F(B[m Where Is   (B[0;7m^K(B[m Cut[37;57H(B[0;7m^T(B[m Execute[38d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify[2d#!/bin/bash[4dif [ -z "$1" ]; then[5;9Hecho "Please input Second Argument it acts as an destination fo(B[0;7m>[6;9H(B[mexit 1[7dfi[9dDEST_FOLDER="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-bac(B[0;7m>[11;1H(B[mSOURCE_DIR="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-back(B[0;7m>[13;1H(B[mecho "Backup begins...."[15dmkdir -p "$DEST_FOLDER"[17dcp -r "$SOURCE_DIR"/* "$DEST_FOLDER"[19decho "Backup Completed"[2d[?12l[?25h[?25l[?12l[?25h[3d[?25l[?12l[?25h[4d[?25l[?12l[?25h[5d[?25l[?12l[?25h[6d[?25l[?12l[?25h[7d[?25l[?12l[?25h[8d[?25l[?12l[?25h[9d[?25l[?12l[?25h[10d[?25l[?12l[?25h[11d[?25l[?12l[?25h[12d[?25l[?12l[?25h[13d[?25l[?12l[?25h[A[?25l[1;63H(B[0;7mModified(B[m[12;35r[12;1HM[1;38r[13;1H[?12l[?25h[?25l[12;35r[12;1HM[1;38r[14;1H[?12l[?25h[?25l[?12l[?25h[A[?25l[12;35r[35;1H
+[1;38r[12;1H[?12l[?25h[?25l[2d[K[4d[K[5d(B[0;7m<(B[mgument it acts as an destination folder to copy the files, thankyou."[K[6d[K[7d[K[9d(B[0;7m<(B[mx-from-scratch-labs/day-04-bash-backup/$1_$(date +%F)/"[K[11d(B[0;7m<(B[m-from-scratch-labs/day-04-bash-backup/server_backup/active_configs"[K[14d[K[16d[K[17d(B[0;7m<[18d(B[m[K[20d[K[11;69H[?12l[?25h[?25l[2d#!/bin/bash[4dif [ -z "$1" ]; then[5;8H[1K echo "Please input Second Argument it acts as an destination fo(B[0;7m>[6;9H(B[mexit 1[7dfi[9dDEST_FOLDER="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-bac(B[0;7m>[11;1H(B[mSOURCE_DIR="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-back(B[0;7m>[13;1H(B[mecho "Backup begins...."[15dmkdir -p "$DEST_FOLDER"[17dcp -r "$SOURCE_DIR"/* "$DEST_FOLDER"[19decho "Backup Completed"[12d[?12l[?25h[?25l[13;25H[?12l[?25h[?25l[36d[K[14d[?12l[?25h[?25l[15;24H[?12l[?25h[?25l[16d[?12l[?25h[?25l[17;37H[?12l[?25h[?25l[18d[?12l[?25h[?25l[19;24H[?12l[?25h[?25l[20d[?12l[?25h[?25l[?12l[?25h[?25l[21d[?12l[?25h[?25l[?12l[?25he[?25l[?12l[?25hc[?25l[?12l[?25hh[?25l[?12l[?25ho[?25l[?12l[?25h [?25l[?12l[?25h"[?25l[?12l[?25h"[?25l[?12l[?25h[?25l[?12l[?25hB"[?25l[?12l[?25ha"[?25l[?12l[?25hc"[?25l[?12l[?25hk"[?25l[?12l[?25hu"[?25l[?12l[?25hp"[?25l[?12l[?25h "[?25l[?12l[?25hh"[?25l[?12l[?25ha"[?25l[?12l[?25hs"[?25l[?12l[?25h "[?25l[?12l[?25hb"[?25l[?12l[?25he"[?25l[?12l[?25hee"[?25l[?12l[?25hn"[?25l[?12l[?25h "[?25l[?12l[?25hd"[?25l[?12l[?25ho"[?25l[?12l[?25hn"[?25l[?12l[?25he"[?25l[?12l[?25h "[?25l[?12l[?25ho"[?25l[?12l[?25hn"[?25l[?12l[?25h "[?25l[?12l[?25h$"[?25l[?12l[?25h("[?25l[?12l[?25h)"[?25l[?12l[?25h[?25l[?12l[?25hd)"[?25l[?12l[?25ha)"[?25l[?12l[?25ht)"[?25l[?12l[?25he)"[?25l[?12l[?25h_)"[?25l[?12l[?25h)"[K[?25l[?12l[?25h )"[?25l[?12l[?25h+)"[?25l[?12l[?25hs)"[?25l[?12l[?25h)"[K[?25l[?12l[?25h%)"[?25l[?12l[?25hs)"[?25l[?12l[?25h)"[K[?25l[?12l[?25hS)"[?25l[?12l[?25h)[?25l[?12l[?25h"[?25l[?12l[?25h [?25l[?12l[?25h>[?25l[?12l[?25h>[?25l[?12l[?25h [?25l[?12l[?25hb[?25l[?12l[?25ha[?25l[?12l[?25hc[?25l[?12l[?25hk[?25l[?12l[?25hu[?25l[?12l[?25hp[?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25hb[?25l[?12l[?25ha[?25l[?12l[?25hc[?25l[?12l[?25hk[?25l[?12l[?25hu[?25l[?12l[?25hp[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25hg[?25l[?12l[?25h.[?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h.[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25hg[?25l[36;30H(B[0;7m[ Writing... ](B[m[1;63H(B[0;7m        (B[m[36;28H(B[0;7m[ Wrote 20 lines ](B[m[?12l[?25h[21;57H[?25l[?12l[?25h[A[?25l[?12l[?25h[19;24H[?25l[?12l[?25h[A[?25l[?12l[?25h[17;37H[?25l[?12l[?25h[A[?25l[?12l[?25h[15;24H[?25l[?12l[?25h[A[?25l[?12l[?25h[13;25H[?25l[?12l[?25h[A[?25l[2d[K[4d[K[5d(B[0;7m<(B[mgument it acts as an destination folder to copy the files, thankyou."[K[6d[K[7d[K[9d(B[0;7m<(B[mx-from-scratch-labs/day-04-bash-backup/$1_$(date +%F)/"[K[11d(B[0;7m<(B[m-from-scratch-labs/day-04-bash-backup/server_backup/active_configs"[K[13d[K[15d[K[17d(B[0;7m<(B[m[K[19d[K[21d(B[0;7m<(B[m[35P[11;69H[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[36d[K[?12l[?25h[11;59H[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[2d#!/bin/bash[4dif [ -z "$1" ]; then[5;8H[1K echo "Please input Second Argument it acts as an destination fo(B[0;7m>[6;9H(B[mexit 1[7dfi[9dDEST_FOLDER="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-bac(B[0;7m>[11;1H(B[mSOURCE_DIR="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-back(B[0;7m>[13;1H(B[mecho "Backup begins...."[15dmkdir -p "$DEST_FOLDER"[17dcp -r "$SOURCE_DIR"/* "$DEST_FOLDER"[19decho "Backup Completed"[21decho "Backup has been done on $(date +%S)" >> backup.log[10d[?12l[?25h[?25l[2d[K[4d[K[5d(B[0;7m<(B[mut Second Argument it acts as an destination folder to copy the files,[6d[K[7d[K[9d(B[0;7m<(B[mnamohan/linux-from-scratch-labs/day-04-bash-backup/$1_$(date +%F)/"[K[11d(B[0;7m<(B[mamohan/linux-from-scratch-labs/day-04-bash-backup/server_backup/active[13d(B[0;7m<(B[m[K[15d[K[17d(B[0;7m<(B[m[23P[19d[K[21d(B[0;7m<(B[m[23P[9;69H[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[1;63H(B[0;7mModified(B[m[?12l[?25h[9;39H[1P[?25l[?12l[?25h5-bash-backup/$1_$(date +%F)/"[9;40H[?25l[?12l[?25h-[?25l[?12l[?25hb[?25l[?12l[?25ha[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25h-[?25l[?12l[?25hb[?25l[?12l[?25ha[?25l[?12l[?25hc[?25l[?12l[?25hk[?25l[?12l[?25hu[?25l[?12l[?25hp[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25hc/$1_$(date +%F)/"[9;42H[?25l[?12l[?25hr/$1_$(date +%F)/"[9;43H[?25l[?12l[?25ho/$1_$(date +%F)/"[9;44H[?25l[?12l[?25hn/$1_$(date +%F)/"[9;45H[?25l[36;30H(B[0;7m[ Writing... ](B[m[1;63H(B[0;7m        (B[m[36;28H(B[0;7m[ Wrote 20 lines ](B[m[?12l[?25h[9;45H[?25l[36d[J[38d[?12l[?25h[38;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hnano backup.sh[14Dls            [12Dcp ~/linux-from-scratch-labs/day-04-bash-backup/backup.sh .[59Dtree                                                       [55Dcp ~/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[56D/home/krishnamohan/linux-bash-scratc[2Clabs/day-04-ba[2C-backup/backup.sh .[K[Apwd[K[1B[K[A[5Ccp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[K[Apwd[K[1B[K[A[5Cls cp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh /home/krishnamohn/linux-bash-scratch-labs/day-05-cron[K[53D~[40P[26C[K[14D[A[13D~[41P[25Cp.sh ~/day-05-cron[K[1B[K[A[49C[44D-r ~/day-04-bash-backup/backup.sh ~/day-05-cron[24D[10P[14C          [10D[14D/backup.sh ~/day-05-cron[47D[3P[44C   [44D/home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh ~/day-05-cron[K[13D/home/krishnamohn/linux-bash-scratch-labs/day-05-cron[A[56Dls[K[1B[K[A[4Cpwdcp /home/krishnamohan/linux-bash-scratch-labs/day-04-bash-backup/backup.sh .[K[A~[17P[49Cp.sh .[K[1B[K[A[61C[59Dtree                                                       [55Dcp ~/linux-from-scratch-labs/day-04-bash-backup/backup.sh .[59Dls                                                         [57Dnano backup.sh[14D              [14Dccron   c  ccp - c  ../backup.sh         .  cchmod    mod _ +x backup.sh[?2004l[1B[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+backup.sh  terminal_session.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h../backup.sh T Backup_folder[?2004l
+Backup begins....
+Backup Completed
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcca t backup.log[?2004l
+Backup has been done on 10
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcat backup.log[14D./backup.sh Backup_folder[?2004l
+Backup begins....
+Backup Completed
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h./backup.sh Backup_folder[25Dcat backup.log           [11D[?2004l
+Backup has been done on 10
+Backup has been done on 39
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcat backup.log[14D./backup.sh Backup_folder[25Dcat backup.log           [11D[14D./backup.sh Backup_folder[25Dcat backup.log           [11D[14D./backup.sh Backup_folder[25Dls                       [23Dchmod +x backup.sh[18Dnano[4P[10C    [?2004l
+[?2004h[?1049h[22;0;0t[1;38r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[36;30H(B[0;7m[ Reading... ](B[m[36;28H(B[0;7m[ Read 20 lines ](B[m[H(B[0;7m  GNU nano 9.3                   backup.sh                              [1;71H(B[m[37d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^F(B[m Where Is   (B[0;7m^K(B[m Cut[37;57H(B[0;7m^T(B[m Execute[38d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify[2d#!/bin/bash[4dif [ -z "$1" ]; then[5;9Hecho "Please input Second Argument it acts as an destination fo(B[0;7m>[6;9H(B[mexit 1[7dfi[9dDEST_FOLDER="/home/krishnamohan/linux-from-scratch-labs/day-05-cron/$1_(B[0;7m>[11;1H(B[mSOURCE_DIR="/home/krishnamohan/linux-from-scratch-labs/day-04-bash-back(B[0;7m>[13;1H(B[mecho "Backup begins...."[15dmkdir -p "$DEST_FOLDER"[17dcp -r "$SOURCE_DIR"/* "$DEST_FOLDER"[19decho "Backup Completed"[21decho "Backup has been done on $(date +%S)" >> backup.log[2d[?12l[?25h[?25l[?12l[?25h[3d[?25l[?12l[?25h[4d[?25l[?12l[?25h[5d[?25l[?12l[?25h[6d[?25l[?12l[?25h[7d[?25l[?12l[?25h[8d[?25l[?12l[?25h[9d[?25l[?12l[?25h[10d[?25l[?12l[?25h[11d[?25l[?12l[?25h[12d[?25l[?12l[?25h[13d[?25l[?12l[?25h[14d[?25l[?12l[?25h[15d[?25l[?12l[?25h[16d[?25l[?12l[?25h[17d[?25l[?12l[?25h[18d[?25l[?12l[?25h[19d[?25l[?12l[?25h[20d[?25l[?12l[?25h[21d[?25l[36d[K[?12l[?25h[22d[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[21;57H[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[1;63H(B[0;7mModified(B[m[?12l[?25h[21;40H[1P[?25l[?12l[?25hs)" >> backup.log[21;41H[?25l[36;30H(B[0;7m[ Writing... ](B[m[1;63H(B[0;7m        (B[m[36;28H(B[0;7m[ Wrote 20 lines ](B[m[?12l[?25h[21;41H[?25l[36d[J[38d[?12l[?25h[38;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hnano backup.sh[14Dcat backup.log[14D./backup.sh Backup_folder[?2004l
+Backup begins....
+Backup Completed
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h./backup.sh Backup_folder[25Dnano backup.sh           [11D[14Dcat backup.log[?2004l
+Backup has been done on 10
+Backup has been done on 39
+Backup has been done on 1797700052
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccrontab -3 e[?2004l
+[?2004h[?1049h[22;0;0t[1;38r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[36;30H(B[0;7m[ Reading... ](B[m[36;29H(B[0;7m[ Read 1 line ](B[m[H(B[0;7m  GNU nano 9.3              /tmp/crontab.2muzx1                         [1;71H(B[m[37d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^F(B[m Where Is   (B[0;7m^K(B[m Cut[37;57H(B[0;7m^T(B[m Execute[38d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify[2d* * * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamoha(B[0;7m>[2;1H(B[m[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[3d[?25l[A(B[0;7m<(B[marget_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[K[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[36d[K[?12l[?25h[2;52H[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25lTarget_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[4G[?12l[?25h[?25l/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[4G[?12l[?25h[?25ls/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[4G[?12l[?25h[?25lbs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[2;4H[?12l[?25h[?25labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>(B[0;7m>[2;4H(B[m[?12l[?25h[?25llabs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2[4G[?12l[?25h[?25l_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt [4G[?12l[?25h[?25ln_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt[4G[?12l[?25h[?25lon_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.tx[4G[?12l[?25h[?25lron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.t[4G[?12l[?25h[?25lcron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.[4G[?12l[?25h[?25l/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile[4G[?12l[?25h[?25ln/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfil[4G[?12l[?25h[?25lan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfi[4G[?12l[?25h[?25lhan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testf[4G[?12l[?25h[?25lohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_test[4G[?12l[?25h[?25lmohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_tes[4G[?12l[?25h[?25lamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_te[4G[?12l[?25h[?25lnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_t[4G[?12l[?25h[?25lhnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_[4G[?12l[?25h[?25lshnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron[4G[?12l[?25h[?25lishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cro[4G[?12l[?25h[?25lrishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cr[4G[?12l[?25h[?25lkrishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/c[4G[?12l[?25h[?25l/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/[4G[?12l[?25h[?25le/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs[4G[?12l[?25h[?25lme/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_lab[4G[?12l[?25h[?25lome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_la[4G[?12l[?25h[?25lhome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_l[4G[?12l[?25h[?25l/home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_[4G[?12l[?25h[?25l /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron[4G[?12l[?25h[?25lh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cro[4G[?12l[?25h[?25lsh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cr[4G[?12l[?25h[?25l.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/c[4G[?12l[?25h[?25le.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/[4G[?12l[?25h[?25lle.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan[4G[?12l[?25h[?25lile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoha[4G[?12l[?25h[?25lfile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoh[4G[?12l[?25h[?25l_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamo[4G[?12l[?25h[?25lt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnam[4G[?12l[?25h[?25lpt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishna[4G[?12l[?25h[?25lipt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishn[4G[?12l[?25h[?25lript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krish[4G[?12l[?25h[?25lcript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kris[4G[?12l[?25h[?25lscript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kri[4G[?12l[?25h[?25l/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kr[4G[?12l[?25h[?25ls/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/k[4G[?12l[?25h[?25lbs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/[4G[?12l[?25h[?25labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home[4G[?12l[?25h[?25llabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /hom[4G[?12l[?25h[?25l_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /ho[4G[?12l[?25h[?25ln_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /h[4G[?12l[?25h[?25lon_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /[4G[?12l[?25h[?25lron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> [4G[?12l[?25h[?25lcron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >>[4G[?12l[?25h[?25l/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder [4G[?12l[?25h[?25ln/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder [4G[?12l[?25h[?25lan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder[4G[?12l[?25h[?25lhan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folde[4G[?12l[?25h[?25lohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fold[4G[?12l[?25h[?25lmohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fol[4G[?12l[?25h[?25lamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fo[4G[?12l[?25h[?25lnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_f[4G[?12l[?25h[?25lhnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_[4G[?12l[?25h[?25lshnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target[4G[?12l[?25h[?25lishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Targe[4G[?12l[?25h[?25lrishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Targ[4G[?12l[?25h[?25lkrishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Tar[4G[?12l[?25h[?25l/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Ta[4G[?12l[?25h[?25le/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/T[4G[?12l[?25h[?25lme/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/[4G[?12l[?25h[?25lome/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs[4G[?12l[?25h[?25lhome/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_lab[4G[?12l[?25h[?25l/home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_la[4G[?12l[?25h[?25l /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_l[4G[?12l[?25h[?25l* /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_[4G[?12l[?25h[?25l * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron[4G[?12l[?25h[?25l* * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cro[4G[?12l[?25h[?25l * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cr[4G[?12l[?25h[?25l* * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/c[4G[?12l[?25h[?25l * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/[4G[?12l[?25h[?25l* * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan[4G[?12l[?25h[?25l* * * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamoha* *[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h*[?25l[?12l[?25h [?25l[?12l[?25h*[?25l[?12l[?25h [?25l[?12l[?25h*[?25l[?12l[?25h [?25l[?12l[?25h*[?25l[?12l[?25h [?25l[?12l[?25h*[?25l[?12l[?25h [?25l[?12l[?25h/[?25l[?12l[?25hh[?25l[?12l[?25ho[?25l[?12l[?25hm[?25l[?12l[?25he[?25l[?12l[?25h/[?25l[?12l[?25hk[?25l[?12l[?25hr[?25l[?12l[?25hi[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25hn[?25l[?12l[?25ha[?25l[?12l[?25hm[?25l[?12l[?25ho[?25l[?12l[?25hh[?25l[?12l[?25ha[?25l[?12l[?25hn[?25l[?12l[?25h/[?25l[?12l[?25hc[?25l[?12l[?25hr[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25h_[?25l[?12l[?25hl[?25l[?12l[?25ha[?25l[?12l[?25hb[?25l[?12l[?25hs[?25l[?12l[?25h/[?25l[?12l[?25hs[?25l[?12l[?25hc[?25l[?12l[?25hr[?25l[?12l[?25hi[?25l[?12l[?25hp[?25l[?12l[?25ht[?25l[?12l[?25h_[?25l[?12l[?25hf[?25l[?12l[?25hi[?25l[?12l[?25hl[?25l[?12l[?25he[?25l[?12l[?25h.[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25h [?25l[?12l[?25h/[?25l[?12l[?25hh[?25l[?12l[?25ho[?25l[?12l[?25hm[?25l[?12l[?25he[?25l[?12l[?25h/[?25l[?12l[?25hk[?25l[?12l[?25hr[?25l[?12l[?25hi[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25hn[?25l[?12l[?25ha[?25l[?12l[?25hm[?25l(B[0;7m<(B[m* * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan[?12l[?25h[?25l[C * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/[?12l[?25h[?25l[C* * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/c[?12l[?25h[?25l[C * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cr[?12l[?25h[?25l[C* * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cro[?12l[?25h[?25l[C * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron[?12l[?25h[?25l[C* /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_[?12l[?25h[?25l[C /home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_l[?12l[?25h[?25l[C/home/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_la[?12l[?25h[?25l[Chome/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_lab[?12l[?25h[?25l[Come/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs[?12l[?25h[?25l[Cme/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/[?12l[?25h[?25l[Ce/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/T[?12l[?25h[?25l[C/krishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Ta[?12l[?25h[?25l[Ckrishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Tar[?12l[?25h[?25l[Crishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Targ[?12l[?25h[?25l[Cishnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Targe[?12l[?25h[?25l[Cshnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target[?12l[?25h[?25l[Chnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_[?12l[?25h[?25l[Cnamohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_f[?12l[?25h[?25l[Camohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fo[?12l[?25h[?25l[Cmohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fol[?12l[?25h[?25l[Cohan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_fold[?12l[?25h[?25l[Chan/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folde[?12l[?25h[?25l[Can/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder[?12l[?25h[?25l[Cn/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder [?12l[?25h[?25l[C/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >[?12l[?25h[?25l[Ccron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >[?12l[?25h[?25l[Cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> [?12l[?25h[?25l[Con_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /[?12l[?25h[?25l[Cn_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /h[?12l[?25h[?25l[C_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /ho[?12l[?25h[?25l[Clabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /hom[?12l[?25h[?25l[Cabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home[?12l[?25h[?25l[Cbs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/[?12l[?25h[?25l[Cs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/k[?12l[?25h[?25l[C/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kr[?12l[?25h[?25l[Cscript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kri[?12l[?25h[?25l[Ccript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kris[?12l[?25h[?25l[Cript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krish[?12l[?25h[?25l[Cipt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishn[?12l[?25h[?25l[Cpt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishna[?12l[?25h[?25l[Ct_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnam[?12l[?25h[?25l[C_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamo[?12l[?25h[?25l[Cfile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoh[?12l[?25h[?25l[Cile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoha[?12l[?25h[?25l[Cle.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan[?12l[?25h[?25l[Ce.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/[?12l[?25h[?25l[C.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/c[?12l[?25h[?25l[Csh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cr[?12l[?25h[?25l[Ch /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cro[?12l[?25h[?25l[C /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron[?12l[?25h[?25l[C/home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_[?12l[?25h[?25l[Chome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_l[?12l[?25h[?25l[Come/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_la[?12l[?25h[?25l[Cme/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_lab[?12l[?25h[?25l[Ce/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs[?12l[?25h[?25l[C/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25le/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs[4G[?12l[?25h[?25lme/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_lab[4G[?12l[?25h[?25lome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_la[4G[?12l[?25h[?25lhome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_l[4G[?12l[?25h[?25l/home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_[4G[?12l[?25h[?25l /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron[4G[?12l[?25h[?25lh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cro[4G[?12l[?25h[?25lsh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cr[4G[?12l[?25h[?25l.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/c[4G[?12l[?25h[?25le.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/[4G[?12l[?25h[?25lle.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan[4G[?12l[?25h[?25lile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoha[4G[?12l[?25h[?25lfile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoh[4G[?12l[?25h[?25l_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamo[4G[?12l[?25h[?25lt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnam[4G[?12l[?25h[?25lpt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishna[4G[?12l[?25h[?25lipt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishn[4G[?12l[?25h[?25lript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krish[4G[?12l[?25h[?25lcript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kris[4G[?12l[?25h[?25lscript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kri[4G[?12l[?25h[?25l/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kr[4G[?12l[?25h[?25ls/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/k[4G[?12l[?25h[?25lbs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/[4G[?12l[?25h[?25labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home[4G[?12l[?25h[?25llabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /hom[4G[?12l[?25h[?25l_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /ho[4G[?12l[?25h[?25ln_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /h[4G[?12l[?25h[?25lon_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /[4G[?12l[?25h[?25lron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> [4G[?12l[?25h[?25lcron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >>[4G[?12l[?25h[?25l/cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder [4G[?12l[?25h[?25l[?12l[?25hr[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25h_[?25l[?12l[?25hl[?25l[?12l[?25ha[?25l[?12l[?25hb[?25l[?12l[?25hs[?25l[?12l[?25h/[?25l[?12l[?25hs[?25l[?12l[?25hc[?25l[?12l[?25hr[?25l[?12l[?25hi[?25l[?12l[?25hp[?25l[?12l[?25ht[?25l[?12l[?25h_[?25l[?12l[?25hf[?25l[?12l[?25hi[?25l[?12l[?25hl[?25l[?12l[?25he[?25l[?12l[?25h.[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25h [?25l[?12l[?25h/[?25l[?12l[?25hh[?25l[?12l[?25ho[?25l[?12l[?25hm[?25l[?12l[?25he[?25l[?12l[?25h/[?25l[?12l[?25hk[?25l[?12l[?25hr[?25l[?12l[?25hi[?25l[?12l[?25hs[?25l[?12l[?25hh[?25l[?12l[?25hn[?25l[?12l[?25ha[?25l[?12l[?25hm[?25l[?12l[?25ho[?25l[?12l[?25hh[?25l[?12l[?25ha[?25l[?12l[?25hn[?25l[?12l[?25h/[?25l[?12l[?25hc[?25l[?12l[?25hr[?25l[?12l[?25ho[?25l[?12l[?25hn[?25l[?12l[?25h_[?25l[?12l[?25hl[?25l[?12l[?25ha[?25l[?12l[?25hb[?25l[?12l[?25hs[?25l[?12l[?25h/[?25l[?12l[?25hT[?25l[?12l[?25ha[?25l[?12l[?25hr[?25l[?12l[?25hg[?25l[?12l[?25he[?25l[?12l[?25ht[?25l[?12l[?25h_[?25l[?12l[?25hf[?25l[?12l[?25ho[?25l[?12l[?25hl[?25l[?12l[?25hd[?25l[?12l[?25he[?25l[Ccron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >[?12l[?25h[?25l[Cron_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> [?12l[?25h[?25l[Con_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /[?12l[?25h[?25l[Cn_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /h[?12l[?25h[?25l[C_labs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /ho[?12l[?25h[?25l[Clabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /hom[?12l[?25h[?25l[Cabs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home[?12l[?25h[?25l[Cbs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/[?12l[?25h[?25l[Cs/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/k[?12l[?25h[?25l[C/script_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kr[?12l[?25h[?25l[Cscript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kri[?12l[?25h[?25l[Ccript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/kris[?12l[?25h[?25l[Cript_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krish[?12l[?25h[?25l[Cipt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishn[?12l[?25h[?25l[Cpt_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishna[?12l[?25h[?25l[Ct_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnam[?12l[?25h[?25l[C_file.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamo[?12l[?25h[?25l[Cfile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoh[?12l[?25h[?25l[Cile.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamoha[?12l[?25h[?25l[Cle.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan[?12l[?25h[?25l[Ce.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/[?12l[?25h[?25l[C.sh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/c[?12l[?25h[?25l[Csh /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cr[?12l[?25h[?25l[Ch /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cro[?12l[?25h[?25l[C /home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron[?12l[?25h[?25l[C/home/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_[?12l[?25h[?25l[Chome/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_l[?12l[?25h[?25l[Come/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_la[?12l[?25h[?25l[Cme/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_lab[?12l[?25h[?25l[Ce/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs[?12l[?25h[?25l[C/krishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/[?12l[?25h[?25l[Ckrishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/c[?12l[?25h[?25l[Crishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cr[?12l[?25h[?25l[Cishnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cro[?12l[?25h[?25l[Cshnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron[?12l[?25h[?25l[Chnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_[?12l[?25h[?25l[Cnamohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_t[?12l[?25h[?25l[Camohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_te[?12l[?25h[?25l[Cmohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_tes[?12l[?25h[?25l[Cohan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_test[?12l[?25h[?25l[Chan/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testf[?12l[?25h[?25l[Can/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfi[?12l[?25h[?25l[Cn/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfil[?12l[?25h[?25l[C/cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile[?12l[?25h[?25l[Ccron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.[?12l[?25h[?25l[Cron_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.t[?12l[?25h[?25l[Con_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.tx[?12l[?25h[?25l[Cn_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt[?12l[?25h[?25l[C_labs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt [?12l[?25h[?25l[Clabs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2[?12l[?25h[?25l[Cabs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>[?12l[?25h[?25l[Cbs/Target_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[2;69H[?12l[?25h[?25l[C[1P[69G[?12l[?25h[?25l[C[1P[69G[?12l[?25h[?25l[C[1P[69G[?12l[?25h[?25l[C[1P[69G[?12l[?25h[?25l* * * * * /home/krishnamohan/cron_labs/script_file.sh /home/krishnamoha(B[0;7m>[3;1H(B[m[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?25l[A(B[0;7m<(B[marget_folder >> /home/krishnamohan/cron_labs/cron_testfile.txt 2>&1[K[?12l[?25h[?25l[36;30H(B[0;7m[ Writing... ](B[m[1;71H[36;29H(B[0;7m[ Wrote 1 line ](B[m[?12l[?25h[2;69H[?25l[36d[J[38d[?12l[?25h[38;1H[?1049l[23;0;0t[?1l>[?2004lcrontab: installing new crontab
+Backup of krishnamohan's previous crontab saved to /home/krishnamohan/.cache/crontab/crontab.bak
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccd ..[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hl ppwd  p  ccd .,[?2004l
+cd: no such file or directory: .,
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccd ..[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcccd c cd cron- _labs[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+'~'		 cron_labs	     script_file.sh	  Target_folder
+ active_config	 cron_testfile.txt   Script_logfile.txt
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccat cron_testfile.txt[?2004l
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+Backup has been started
+Backup has been completed
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004h
+Script done on 2026-12-19 23:03:07+05:30 [COMMAND_EXIT_CODE="0"]
