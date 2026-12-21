@@ -1,0 +1,111 @@
+Script started on 2026-12-21 10:27:28+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="76" LINES="36"]
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004httruncate -s 20M bloated.log[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddf -h ~[?2004l
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       120G   42G   78G  35% /home
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddf-i ~[?2004l
+zsh: command not found: df-i
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdf-i ~ -i ~[1C-i ~  -i ~[?2004l
+Filesystem     Inodes IUsed IFree IUse% Mounted on
+/dev/sda1           0     0     0     - /home
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddu -sh ~ *[?2004l
+0	bloated.log
+0	terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddu -sh   h .[?2004l
+0	.
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdu -h . pwd[?2004l
+du: cannot access 'pwd': No such file or directory
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls[?2004l
+bloated.log  terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddf -h tr erminal -session.o log[P[21C [22Ds terminal-session.log[21Dh terminal-session.log[21D[?2004l
+df: invalid option -- 's'
+Try 'df --help' for more information.
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdf -sh terminal-session.log[1Cd[P[25C [26Ddu -sh terminal-session.log[25D[?2004l
+0	terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdu -sh terminal-session.log[27Ddf[25C[27Dls                         [25D[?2004l
+bloated.log  terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls -lh[?2004l
+total 0
+-rw-r--r-- 1 krishnamohan krishnamohan 20M Dec 21 11:17 bloated.log
+-rw-r--r-- 1 krishnamohan krishnamohan   0 Dec 21 10:27 terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddf d du = 0 -sh[?2004l
+0	.
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdu -sh ^[?2004l
+du: cannot access '^': No such file or directory
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hdu -sh ^ *[?2004l
+0	bloated.log
+0	terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hddff -   -i % ^ *[?2004l
+Filesystem     Inodes IUsed IFree IUse% Mounted on
+/dev/sda1           0     0     0     - /home
+/dev/sda1           0     0     0     - /home
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlln bloated.log hard_link.log[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls -s bloated.log sf oft_link.log[?2004l
+ls: cannot access 'soft_link.log': No such file or directory
+0 bloated.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hls -s bloated.log soft_link.logl[P[29C [30Dln -s bloated.log soft_link.log[29D[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls 0 -l[?2004l
+total 8
+-rw-r--r-- 2 krishnamohan krishnamohan 20971520 Dec 21 11:17 bloated.log
+-rw-r--r-- 2 krishnamohan krishnamohan 20971520 Dec 21 11:17 hard_link.log
+lrwxrwxrwx 1 krishnamohan krishnamohan       11 Dec 21 12:30 soft_link.log -> bloated.log
+-rw-r--r-- 1 krishnamohan krishnamohan     4096 Dec 21 11:27 terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hrrm bloated.log[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls -l[?2004l
+total 8
+-rw-r--r-- 1 krishnamohan krishnamohan 20971520 Dec 21 11:17 hard_link.log
+lrwxrwxrwx 1 krishnamohan krishnamohan       11 Dec 21 12:30 soft_link.log -> bloated.log
+-rw-r--r-- 1 krishnamohan krishnamohan     4096 Dec 21 11:27 terminal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004h[0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ [0m[27m[24m[J$ ccat o soft- _link.log[?2004l
+cat: soft_link.log: No such file or directory
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hccat  c  eecho ""m"o"h"a"n"" " " " " S"e"r"v"e"r" "i"l"" s" "l"i"v"e"[1C > bloated1.log[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004heechoh "" " "  "[1CServer v1 is live " > b;p   l bloated1.log[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hccat  c  lls -l  l ln 0l  00  -; l bloated 1.log v10 -    current-v1.log[?2004l
+ln: invalid option -- 'l'
+Try 'ln --help' for more information.
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hln -l bloated1.log current-v1.log[P[28C [29Ds bloated1.log current-v1.log[28D[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hccat  c cta c cat bloated1.log[?2004l
+Server v1 is live
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hccat current-v1.log[?2004l
+Server v1 is live
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hlln 0 l lsl ln 0 -snf   fn blocte   ated1.log current0v -  -v2.log     [30Dcat[17P[10C1.log            [12D[14Dbloated1.log  [16Dln -s bloated1.log current-v1.log[29Dl[28C[33Decho "Server v1 is live" > bloated1.logv1.log[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hecho "Server v1 is live" > bloatedv1.log[40Dcat current-v1.log                      [22D blated                    bloatedv1.   1.log bloatedv1.log[1C[1C[P[27C [28Dc[P[27C [28D[P[27C [28Dl bloated1.log bloatedv1.log[27Dln bloated1.log bloatedv1.log[27D[1C bloated1.log bloatedv1.log[27D- bloated1.log bloatedv1.log[27Ds bloated1.log bloatedv1.log[27Dn bloated1.log bloatedv1.log[27Df bloated1.log bloatedv1.log[27D[P[27C [28D[P[27C [28Df bloated1.log bloatedv1.log[27Dn bloated1.log bloatedv1.log[27D[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hccat bloatedv1.lg og[?2004l
+Server v1 is live
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hcat bloatedv1.log[17Dln -sfn bloated1.log bloatedv1.log[34Decho "Server v1 is live" > bloatedv1.log.log 2.log[1C[P[25C [26D2 is live" > bloatedv2.log[25D[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C1.log.log .log 1.log1.log [1C[1C[1C[1C[1C[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hecho "Server v2 is live" > bloated1.log[39Dcat bloatedv1.log                      [22D[?2004l
+Server v2 is live
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hnnano bloated. 1.logv1.log[?2004l
+[?2004h[?1049h[22;0;0t[1;36r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[34;42H(B[0;7m[ Reading... ](B[m[34;41H(B[0;7m[ Read 1 line ](B[m[H(B[0;7m  GNU nano 9.3                             bloatedv1.log                                        [1;95H(B[m[35d(B[0;7m^G(B[m Help[35;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut[35;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location[36d(B[0;7m^X(B[m Exit[36;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[36;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line[2dServer v2 is live[?12l[?25h[?25l[34;41H (B[0;7m[ Writing... ](B[m[1;95H[34;41H(B[0;7m[ Wrote 1 line ](B[m[?12l[?25h[2d[?25l[34d[J[36d[?12l[?25h[36;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hnano bloatedv1.log[18Dcat[P[14C [17Dnano bloatedv1.log[18D                  [18Dnano bloatedv1.log1.log [?2004l
+[?2004h[?1049h[22;0;0t[1;36r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[34;42H(B[0;7m[ Reading... ](B[m[34;41H(B[0;7m[ Read 1 line ](B[m[H(B[0;7m  GNU nano 9.3                              bloated1.log                                        [1;95H(B[m[35d(B[0;7m^G(B[m Help[35;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut[35;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location[36d(B[0;7m^X(B[m Exit[36;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[36;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line[2dServer v2 is live[?12l[?25h[?25l[34d[J[36d[?12l[?25h[36;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hrrm r  ttruncate -s 0 ah  hardlink.log[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hlls -l[?2004l
+total 28
+-rw-r--r-- 1 krishnamohan krishnamohan       18 Dec 21 12:42 bloated1.log
+lrwxrwxrwx 1 krishnamohan krishnamohan       12 Dec 21 12:39 bloatedv1.log -> bloated1.log
+lrwxrwxrwx 1 krishnamohan krishnamohan       12 Dec 21 12:35 current-v1.log -> bloated1.log
+-rw-r--r-- 1 krishnamohan krishnamohan 20971520 Dec 21 11:17 hard_link.log
+-rw-r--r-- 1 krishnamohan krishnamohan        0 Dec 21 12:44 hardlink.log
+lrwxrwxrwx 1 krishnamohan krishnamohan       11 Dec 21 12:30 soft_link.log -> bloated.log
+-rw-r--r-- 1 krishnamohan krishnamohan    12288 Dec 21 12:43 terminal-session.log
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hls -ltruncate -s 0 hardlink.log_link.log[8D[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hlls 0 -l[?2004l
+total 28
+-rw-r--r-- 1 krishnamohan krishnamohan    18 Dec 21 12:42 bloated1.log
+lrwxrwxrwx 1 krishnamohan krishnamohan    12 Dec 21 12:39 bloatedv1.log -> bloated1.log
+lrwxrwxrwx 1 krishnamohan krishnamohan    12 Dec 21 12:35 current-v1.log -> bloated1.log
+-rw-r--r-- 1 krishnamohan krishnamohan     0 Dec 21 12:45 hard_link.log
+-rw-r--r-- 1 krishnamohan krishnamohan     0 Dec 21 12:44 hardlink.log
+lrwxrwxrwx 1 krishnamohan krishnamohan    11 Dec 21 12:30 soft_link.log -> bloated.log
+-rw-r--r-- 1 krishnamohan krishnamohan 12288 Dec 21 12:43 terminal-session.log
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hls -ltruncate -s 0 hard_link.log[27Dls -l                      [22Dtruncate -s 0 hardlink.log[26Dnano bloated1.log         [9Dv1.log[18Dcat[P[14C [17Decho "Server v2 is live" > bloated1.log[39Dcat bloatedv1.log                      [22D[17Dln -sfn bloated1.log bloatedv1.log[34Decho "Server v1 is live" > bloatedv1.log[40Dcat current-v1.log                      [22D[14Dbloated1.log  [16Dln -s bloated1.log current-v1.log[29Dl[28C[33Decho "Server v1 is live" > bloated1.log[26D[3P[23C   [36Dcat soft_link.log                   [19D[17Dls -l            [12Drm bloated.log[14Dls -l         [9Dln[2Cs bloated.log soft_link.log[31Dls[29C[31Dln[3P[13Chard[9C   [28Ddf -i *                     [21Ddu[2Csh *^*[8Ddf[2Ci * ln bloated.log hard_link.log[28Dls -s bloated.log soft_link.log[31Dln[29C[31Dls[2Cl                          [26Drm bloated.log[14Dls -l         [9Dcat soft_link.log[17Decho "Server is live" > bloated1.log[23Dv1 is live" > bloated1.log[39Dln -l[21P[13C current-v1.log      [29Ds[28C[33Dcat[P[P[14C                [17D[12Dcurrent-v1.log[18Decho "Server v1 is live" > bloatedv1.log[40Dln -sfn bloated1.log[6P[14C      [34Dcat[17P[14C                 [17D[17Decho "Server v2 is live" > bloated1.log[39Dcat bloatedv1.log                      [22D[17Dnano bloatedv1.log1.log v1.log1.log v1.log               n  lls l  rrm hardlink.log[?2004l
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hlls[?2004l
+bloated1.log   current-v1.log  proof.png      terminal-session.log
+bloatedv1.log  hard_link.log   soft_link.log
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hRREADME.md[?2004l
+zsh: command not found: README.md
+[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004hREADME.mdnREADME.md[9DnaREADME.md[9DnREADME.md[9DoREADME.md[9D README.md[9D[?2004l
+[?2004h[?1049h[22;0;0t[1;36r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[34;43H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 9.3                               README.md                                          [1;95H(B[m[35d(B[0;7m^G(B[m Help[35;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut[35;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location[36d(B[0;7m^X(B[m Exit[36;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[36;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line[2d[?12l[?25h[?25l[1;87H(B[0;7mModified[34d(B[m[K[1;95H[2d# Day 09 — Inodes, Hard Links, Symlinks & Sparse Files[4d## Problem[5dDisk space reports odd behavior: a file shows 20MB logical size but uses 0 physical blocks, and(B[0;7m>[7;1H(B[m## Key Mechanics[8d- `truncate -s 20M bloated.log`: creates a **sparse file** — inode size is 20M, physical disk b(B[0;7m>[9;1H(B[m- `ls -lh`: reads inode metadata (logical size); `du -sh`: reads allocated physical blocks.[10d- `df -h`: filesystem-level block usage; `df -i`: inode table usage (on XFS dynamic inodes, it (B[0;7m>[11;1H(B[m- `ln bloated.log hard_link.log`: second directory entry pointing to same inode; link count bec(B[0;7m>[12;1H(B[m- `ln -s bloated.log soft_link.log`: new inode containing path string `"bloated.log"`; link cou(B[0;7m>[13;1H(B[m- `rm bloated.log`: removes directory entry, decrements link count (2 → 1). Hard link keeps dat(B[0;7m>[14;1H(B[m- `ln -sfn target linkname`: force-update an existing symlink atomically (common for `current` (B[0;7m>[15;1H(B[m- `truncate -s 0 file`: zeroes file size while preserving inode and open file descriptors (safe(B[0;7m>[17;1H(B[m## Troubleshooting Log[18d1. `df-i`, `df -sh`, `du -h pwd`, `du -sh ^`, `ln -l` → invalid options/paths; corrected to `df(B[0;7m>[19;1H(B[m2. Tested hard link (`hard_link.log`) and soft link (`soft_link.log`), deleted original `bloate(B[0;7m>[20;1H(B[m3. Tested atomic symlink repoint (`ln -sfn bloated1.log bloatedv1.log`) and updated `bloated1.l(B[0;7m>[21;1H(B[m4. Typo `hardlink.log` vs `hard_link.log` created a separate 0-byte file; then ran `truncate -s(B[0;7m>[23;1H(B[m## Why It Matters in DevOps[24d- "No space left on device" happens from **block exhaustion** or **inode exhaustion**.[25d- Deleting an open log file doesn't free space until the process closes the fd—use `truncate -s(B[0;7m>[26;1H(B[m- Symlink flip (`current -> v2`) is how deployments switch release directories without downtime.[28;1H## Raw Evidence[29d- `terminal-session.log`[30d- `proof.png`[?12l[?25h[?25l[34;42H(B[0;7m[ Writing... ](B[m[1;87H(B[0;7m        (B[m[34;40H(B[0;7m[ Wrote 29 lines ](B[m[?12l[?25h[30;14H[?25l[34d[J[36d[?12l[?25h[36;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                                                [0m[27m[24m[J$ [K[?2004heexit[?2004l
+
+Script done on 2026-12-21 12:59:59+05:30 [COMMAND_EXIT_CODE="0"]

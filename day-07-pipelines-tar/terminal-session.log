@@ -1,0 +1,98 @@
+Script started on 2026-12-21 08:51:39+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="72" LINES="36"]
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hppwd[?2004l
+/home/krishnamohan/linux-from-scratch-labs/day-07-pipelines-tar
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terminal-session.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmmdk m mkdir [7m-p web_logs && nano web_logs/access.log[27m
+[K[A[8C[27m-[27mp[27m [27mw[27me[27mb[27m_[27ml[27mo[27mg[27ms[27m [27m&[27m&[27m [27mn[27ma[27mn[27mo[27m [27mw[27me[27mb[27m_[27ml[27mo[27mg[27ms[27m/[27ma[27mc[27mc[27me[27ms[27ms[27m.[27ml[27mo[27mg[1B[K[A[47C[?2004l[1B
+[?2004h[?1049h[22;0;0t[1;36r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[34;31H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 9.3              web_logs/access.log                         [1;71H(B[m[35d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^F(B[m Where Is   (B[0;7m^K(B[m Cut[35;57H(B[0;7m^T(B[m Execute[36d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify[2d[?12l[?25h[?25l[1;63H(B[0;7mModified[34d(B[m[K[1;71H[2d92.125.0.1 GET /cache 501[3d12.154.10.5 POST /admin 301[4d192.125.0.1 GET /login  501[5d192.125.0.1 GET /admin 501[6d12.154.10.5 POST /cart 521[7d12.154.10.5 DELETE /password 301[8d124.15.35.45 PUT /cache 200[9d124.155.78.6 POST /access 200[?12l[?25h[?25l[34;30H(B[0;7m[ Writing... ](B[m[1;63H(B[0;7m        (B[m[34;28H(B[0;7m[ Wrote 8 lines ](B[m[?12l[?25h[9;30H[?25l[34d[J[36d[?12l[?25h[36;1H[?1049l[23;0;0t[?1l>[?2004l[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terminal-session.log  web_logs
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terminal-session.log  web_logs
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccut  c  ccd web_logs[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+access.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccut -d' ' -f1 access.log[?2004l
+92.125.0.1
+12.154.10.5
+192.125.0.1
+192.125.0.1
+12.154.10.5
+12.154.10.5
+124.15.35.45
+124.155.78.6
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort[?2004l
+12.154.10.5
+12.154.10.5
+12.154.10.5
+124.15.35.45
+124.155.78.6
+192.125.0.1
+192.125.0.1
+92.125.0.1
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort | uniq -nr[?2004l
+uniq: invalid option -- 'n'
+Try 'uniq --help' for more information.
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort | uniq -nr [?2004l
+uniq: invalid option -- 'n'
+Try 'uniq --help' for more information.
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort | uniq -n c[?2004l
+      3 12.154.10.5
+      1 124.15.35.45
+      1 124.155.78.6
+      2 192.125.0.1
+      1 92.125.0.1
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort | uniq -c | sort 0 -nr[?2004l
+      3 12.154.10.5
+      2 192.125.0.1
+      1 92.125.0.1
+      1 124.155.78.6
+      1 124.15.35.45
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hcut -d' ' -f1 access.log | sort | uniq -c | sort -nr | head ==  -3 2[?2004l
+      3 12.154.10.5
+      2 192.125.0.1
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004httar  t  p ttar -czf access_log_ .tar.gz access.log[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004httar -tzf access_log.tar.gz[?2004l
+access.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004httar -t xzf access__ log.tar.gz -c res   mtar -xzf access_log.tar.gz -c [30Dmktar -xzf access_log.tar.gz -c [30Ddtar -xzf access_log.tar.gz -c [30Ditar -xzf access_log.tar.gz -c [30Drtar -xzf access_log.tar.gz -c [30D tar -xzf access_log.tar.gz -c [30Drtar -xzf access_log.tar.gz -c [30Detar -xzf access_log.tar.gz -c [30Dstar -xzf access_log.tar.gz -c [30D[1Ctar -xzf access_log.tar.gz -c [30Dotar -xzf access_log.tar.gz -c [30Drtar -xzf access_log.tar.gz -c [30Detar -xzf access_log.tar.gz -c [30D tar -xzf access_log.tar.gz -c [30D&tar -xzf access_log.tar.gz -c [30D&tar -xzf access_log.tar.gz -c [30D tar -xzf access_log.tar.gz -c [30D[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1Crestore/ [?2004l
+tar: You may not specify more than one '-Acdtrux', '--delete' or  '--test-label' option
+Try 'tar --help' or 'tar --usage' for more information.
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmkdir restore && tar -xzf access_log.tar.gz -c restore[43D                                                      [54Dmkdir restore && tar -xzf access_log.tar.gz -c restore/[?2004l
+mkdir: cannot create directory ‘restore’: File exists
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmkdir restore && tar -xzf access_log.tar.gz -c restore/-restore && tar -xzf access_log.tar.gz -c restore/[49Dprestore && tar -xzf access_log.tar.gz -c restore/[49D restore && tar -xzf access_log.tar.gz -c restore/[49D[?2004l
+tar: You may not specify more than one '-Acdtrux', '--delete' or  '--test-label' option
+Try 'tar --help' or 'tar --usage' for more information.
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmkdir -p restore && tar -xzf access_log.tar.gz -c restore/[P[9C [10DC restore/[9D[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+access.log  access_log.tar.gz  restore
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccd restorec restore [9Dca restore[8Dt restore[8D[1C[1C[1C[1C[1C[1C[1C[1C/access.log[?2004l
+92.125.0.1 GET /cache 501
+12.154.10.5 POST /admin 301
+192.125.0.1 GET /login  501
+192.125.0.1 GET /admin 501
+12.154.10.5 POST /cart 521
+12.154.10.5 DELETE /password 301
+124.15.35.45 PUT /cache 200
+124.155.78.6 POST /access 200
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccat -r   c  ggrep -v restore       "" "2"0"0"$"[1C access.log[?2004l
+92.125.0.1 GET /cache 501
+12.154.10.5 POST /admin 301
+192.125.0.1 GET /login  501
+192.125.0.1 GET /admin 501
+12.154.10.5 POST /cart 521
+12.154.10.5 DELETE /password 301
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+access.log  access_log.tar.gz  restore
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hccd ..[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004heexit  e  lls[?2004l
+proof.png  terminal-session.log  web_logs
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmmv web_logs  /( * .[?2004l
+zsh: no matches found: web_log/*
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hmv web_log/* .s/* .[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+access.log	   proof.png  terminal-session.log
+access_log.tar.gz  restore    web_logs
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hrrm -rf web_logs[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004heexit[?2004l
+
+Script done on 2026-12-21 09:17:45+05:30 [COMMAND_EXIT_CODE="0"]

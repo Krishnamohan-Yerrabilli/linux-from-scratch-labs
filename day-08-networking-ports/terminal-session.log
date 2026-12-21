@@ -1,0 +1,120 @@
+Script started on 2026-12-21 09:57:40+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="72" LINES="36"]
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hlls[?2004l
+terimnal-session.log
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004heecho ""<">"j>">" h>"2>">" 1>"[1CS"e"r"v"e"r" "I"s" "L"i"v"e"<">"/>"h>"1>"[1C[1C <  > index.html[?2004l
+[1m[7m%[27m[1m[0m                                                                        [0m[27m[24m[J$ [K[?2004hppython3 http.server --bi    8080 --bing  d 127.0.0.1 < > connectin on_status.log 2< ? ? >&1 [K[A[0m[27m[24m[J$ python3 http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1
+[K[A[72C[0m[27m[24m[J$ python3 http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[0m[27m[24m[J$ python3 http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[0m[27m[24m[J$ python3 http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hiip -br a[?2004l
+[1;36mlo               [0mUNKNOWN        [1;35m127.0.0.1[0m/8 [1;94m::1[0m/128 
+[1;36menp5s0           [0m[1;31mDOWN           [0m
+[1;36mwlp9s0           [0m[1;32mUP             [0m[1;35m192.168.4.127[0m/24 [1;94m2406:7400:56:ea5:31a3:9baf:4a96:f0e9[0m/64 [1;94mfe80::e443:5fc5:1d6e:24d9[0m/64 
+[1;36mdocker0          [0m[1;31mDOWN           [0m[1;35m172.17.0.1[0m/16 
+[1;36mbr-9ac693da6fa0  [0m[1;31mDOWN           [0m[1;35m172.18.0.1[0m/16 
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004httcp t  sss -- tulm np[?2004l
+Netid  State   Recv-Q  Send-Q                          Local Address:Port          Peer Address:Port      Process                                       
+udp    UNCONN  0       0                                     0.0.0.0:49244              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=23))       
+udp    UNCONN  0       0                                     0.0.0.0:45491              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=22))       
+udp    UNCONN  0       0                                     0.0.0.0:33387              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=20))       
+udp    UNCONN  19200   0                                     0.0.0.0:5353               0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=16))       
+udp    UNCONN  0       0          [fe80::e443:5fc5:1d6e:24d9]%wlp9s0:546                   [::]:*                                                       
+udp    UNCONN  0       0                                           *:33373                    *:*          users:(("kdeconnectd",pid=1607,fd=21))       
+udp    UNCONN  19008   0                                           *:5353                     *:*          users:(("kdeconnectd",pid=1607,fd=17))       
+udp    UNCONN  0       0                                           *:5353                     *:*          users:(("kdeconnectd",pid=1607,fd=18))       
+udp    UNCONN  0       0                                           *:1716                     *:*          users:(("kdeconnectd",pid=1607,fd=14))       
+tcp    LISTEN  0       4096                                127.0.0.1:37259              0.0.0.0:*                                                       
+tcp    LISTEN  0       4096                                127.0.0.1:631                0.0.0.0:*                                                       
+tcp    LISTEN  0       4096                                    [::1]:631                   [::]:*                                                       
+tcp    LISTEN  0       50                                          *:1716                     *:*          users:(("kdeconnectd",pid=1607,fd=15))       
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hss -tulnp | grep "http.server"[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hss -tulnp | grep "http.server"[20D                    [21D[9Dip[2Cbr a [8Dpython3 http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1-http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[62Dmhttp.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[62D http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1[62D[?2004l
+^X^C[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hpython3 -m http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1  [K&[?2004l
+[1] 81286
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hpython3 -m http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1 &[K[K[A[75C[73Dss -tulnp | grep "http.server"                                           [43D[?2004l[1B[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hss -tulnp | grep "http.server"[30Dpython3 -m [7P[11C 8080 --bind 127.0.0.1 > connection_status.log 2>&1 &[K[A[1Css -tulnp | grep "http.server"[K[1B[K[A[32C[30D                              [30Dss -tulnp | grep "http.server"[30Dpython3 -m [7P[11C 8080 --bind 127.0.0.1 > connection_status.log 2>&1 &[K[K[A[75C[73Dss -tulnp | grep "http.server"                                           [43D[20D                    [21D[?2004l[1BNetid  State   Recv-Q  Send-Q                          Local Address:Port          Peer Address:Port      Process                                       
+udp    UNCONN  0       0                                     0.0.0.0:49244              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=23))       
+udp    UNCONN  0       0                                     0.0.0.0:45491              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=22))       
+udp    UNCONN  0       0                                     0.0.0.0:33387              0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=20))       
+udp    UNCONN  19200   0                                     0.0.0.0:5353               0.0.0.0:*          users:(("kdeconnectd",pid=1607,fd=16))       
+udp    UNCONN  0       0          [fe80::e443:5fc5:1d6e:24d9]%wlp9s0:546                   [::]:*                                                       
+udp    UNCONN  0       0                                           *:33373                    *:*          users:(("kdeconnectd",pid=1607,fd=21))       
+udp    UNCONN  19008   0                                           *:5353                     *:*          users:(("kdeconnectd",pid=1607,fd=17))       
+udp    UNCONN  0       0                                           *:5353                     *:*          users:(("kdeconnectd",pid=1607,fd=18))       
+udp    UNCONN  0       0                                           *:1716                     *:*          users:(("kdeconnectd",pid=1607,fd=14))       
+tcp    LISTEN  0       5                                   127.0.0.1:8080               0.0.0.0:*          users:(("python3",pid=81286,fd=3))           
+tcp    LISTEN  0       4096                                127.0.0.1:37259              0.0.0.0:*                                                       
+tcp    LISTEN  0       4096                                127.0.0.1:631                0.0.0.0:*                                                       
+tcp    LISTEN  0       4096                                    [::1]:631                   [::]:*                                                       
+tcp    LISTEN  0       50                                          *:1716                     *:*          users:(("kdeconnectd",pid=1607,fd=15))       
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlls[?2004l
+connection_status.log  index.html  terimnal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hlsss -tulnp | grep "http.server"" " " " " " " " " " " p"y"t"h"o"n"3"[?2004l
+tcp   LISTEN 0      5                               127.0.0.1:8080       0.0.0.0:*    users:(("python3",pid=81286,fd=3))
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hss -tulnp | grep "python3"" " " " " " " 8"0"8"0"[?2004l
+tcp   LISTEN 0      5                               127.0.0.1:8080       0.0.0.0:*    users:(("python3",pid=81286,fd=3))
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hccurl -v 127.0.01 .1/index.html            1:8080[?2004l
+*   Trying 127.0.0.1:8080...
+* Established connection to 127.0.0.1 (127.0.0.1 port 8080) from 127.0.0.1 port 57924 
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: 127.0.0.1:8080
+> User-Agent: curl/8.23.0
+> Accept: */*
+> 
+* Request completely sent off
+* HTTP 1.0, assume close after body
+< HTTP/1.0 200 OK
+< Server: SimpleHTTP/0.6 Python/3.14.10
+< Date: Mon, 21 Dec 2026 04:33:51 GMT
+< Content-type: text/html
+< Content-Length: 24
+< Last-Modified: Mon, 21 Dec 2026 04:28:08 GMT
+< 
+<h1>Server Is Live</h1>
+* shutting down connection #0
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hcurl -v 127.0.0.1:8080[P[15C [16D[P[15C [16D[P[14C [16D[?2004l
+<h1>Server Is Live</h1>
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hpps aux | grep "8080: "[?2004l
+krishna+   81286  0.0  0.3 110492 25264 pts/2    SN   10:01   0:00 python3 -m http.server 8080 --bind 127.0.0.1
+krishna+   84752  0.0  0.0   6912  4416 pts/2    S+   10:05   0:00 grep 8080
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hps aux | grep "8080"[P[14C [15D[P[14C [15D[P[14C [15D[P[13C [15Dp[P[14C [15D[P[14C [15Dg | grep "8080"[14Dgr | grep "8080"[14De | grep "8080"[14D[P[14C [15Dg[P[14C [15D[P[14C [15Ds | grep "8080"[14Dss | grep "8080"[14D[1C | grep "8080"[14D- | grep "8080"[14Dt | grep "8080"[14Du | grep "8080"[14Dl | grep "8080"[14Dn | grep "8080"[14Dp | grep "8080"[14D[?2004l
+tcp   LISTEN 0      5                               127.0.0.1:8080       0.0.0.0:*    users:(("python3",pid=81286,fd=3))
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hkkill -9 81286[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004h
+[1]  + killed     python3 -m http.server 8080 --bind 127.0.0.1 > connection_status.log 2>&1
+[0m[27m[24m[J$ [Kkill -9 81286[13Dss -tulnp | grep "8080"[23Dp[2Caux[3P[14C   [20Dcurl 127.0.0.1:[4C [14D-v 127.0.0.1:8080[22Dss -tulnp | grep "[4C"python3"[26Dl[2C                       [24Dss -tulnp | grep "http.server"[30Dpython3 -m [7P[11C 8080 --bind 127.0.0.1 > connection_status.log 2>&1 &[K[K[A[75C[73Dss -tulnp | grep "http.server"                                           [43D[30Dpython3 -m [7P[11C 8080 --bind 127.0.0.1 > connection_status.log 2>&1[73Dss -tulnp | grep "http.server"                                           [43D[20D                    [21D | grep "http.server"[30Dpython3 -m [7P[11C 8080 --bind 127.0.0.1 > connection_status.log 2>&1[1C[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[28C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[28C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[29C [30D[P[28C [30D[1C[1C? connection_status.log 2>&1[27D[P[27C [28D> connection_status.log 2>&1[27D[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C[1C &[?2004l[1B[1] 85847
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hsss - s  iip -br a[?2004l
+[1;36mlo               [0mUNKNOWN        [1;35m127.0.0.1[0m/8 [1;94m::1[0m/128 
+[1;36menp5s0           [0m[1;31mDOWN           [0m
+[1;36mwlp9s0           [0m[1;32mUP             [0m[1;35m192.168.4.127[0m/24 [1;94m2406:7400:56:ea5:31a3:9baf:4a96:f0e9[0m/64 [1;94mfe80::e443:5fc5:1d6e:24d9[0m/64 
+[1;36mdocker0          [0m[1;31mDOWN           [0m[1;35m172.17.0.1[0m/16 
+[1;36mbr-9ac693da6fa0  [0m[1;31mDOWN           [0m[1;35m172.18.0.1[0m/16 
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004htttt  sss -u y tulnp | grep ""8"" p"y"t"h"o"n"3"[?2004l
+tcp   LISTEN 0      5                                 0.0.0.0:8000       0.0.0.0:*    users:(("python3",pid=85847,fd=3))
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hkkill -9 5 8587 47[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004h
+[1]  + killed     python3 -m http.server >> connection_status.log 2>&1
+[0m[27m[24m[J$ [Klls[?2004l
+connection_status.log  index.html  terimnal-session.log
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hccat conen  nection_status.log[?2004l
+127.0.0.1 - - [21/Dec/2026 10:03:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 10:04:03] "GET / HTTP/1.1" 200 -
+192.168.4.112 - - [21/Dec/2026 10:07:35] "GET / HTTP/1.1" 200 -
+192.168.4.112 - - [21/Dec/2026 10:07:36] code 404, message File not found
+192.168.4.112 - - [21/Dec/2026 10:07:36] "GET /favicon.ico HTTP/1.1" 404 -
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hcat connection_status.log[25Dls                       [23Dkill -9 85847[13Dss -tulnp | grep "python3"[26Dip[2Cbr a                  [18D[8Dpython3 -m http.server >> connection_status.log 2>&1 &[?2004l
+[1] 90647
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hpython3 -m http.server >> connection_status.log 2>&1 &[54Dcat[22P[23C                            [29D[?2004l
+127.0.0.1 - - [21/Dec/2026 10:03:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 10:04:03] "GET / HTTP/1.1" 200 -
+192.168.4.112 - - [21/Dec/2026 10:07:35] "GET / HTTP/1.1" 200 -
+192.168.4.112 - - [21/Dec/2026 10:07:36] code 404, message File not found
+192.168.4.112 - - [21/Dec/2026 10:07:36] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.4.112 - - [21/Dec/2026 10:11:04] code 404, message File not found
+192.168.4.112 - - [21/Dec/2026 10:11:04] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.4.112 - - [21/Dec/2026 10:11:06] "GET / HTTP/1.1" 304 -
+192.168.4.112 - - [21/Dec/2026 10:11:07] "GET / HTTP/1.1" 304 -
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004hcat connection_status.log[25Dpython3 -m http.server >> connection_status.log 2>&1 &[54Dcat[22P[23C                            [29D[25Dls                       [23Dkill -9 85847     90647[?2004l
+[1m[7m%[27m[1m[0m                                                                            [0m[27m[24m[J$ [K[?2004h
+[1]  + killed     python3 -m http.server >> connection_status.log 2>&1
+[0m[27m[24m[J$ [Kkill -9 90647[13Dcat connection_status.log[25Dpython3 -m http.server >> connection_status.log 2>&1 &[54Dcat[22P[23C                            [29D[25Dls                       [23Dcat connection_status.log[25Dpython3 -m http.server >> connection_status.log 2>&1 &[54Dcat[22P[23C                            [29D[25Dkill -9 90647            [12D[13D             [13Deexot  it[?2004l
+
+Script done on 2026-12-21 10:13:20+05:30 [COMMAND_EXIT_CODE="0"]

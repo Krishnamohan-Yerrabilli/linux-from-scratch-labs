@@ -1,0 +1,14 @@
+#!/bin/bash
+
+[Unit]
+Description=Service status Clean Running
+
+[Service]
+Type=simple
+ExecStart=/home/krishnamohan/linux-from-scratch-labs/day-06-systemd/heartbeat.sh
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+
+
